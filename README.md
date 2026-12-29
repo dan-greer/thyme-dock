@@ -4,10 +4,10 @@ Containerized Spring Boot API for fetching holdings and transactions from a Mari
 
 # Run Instructions
 
-The application runs through containerized instances of the Spring Boot app thyme-dock and MariaDB.
-To run both together: `docker compose up --build -d`
-To run just thyme-dock: `docker compose up -d app`
-To run just the database: `docker  compose up -d mariadb`
+The application runs through containerized instances of the Spring Boot app thyme-dock and MariaDB. <br>
+To run both together: `docker compose up --build -d` <br>
+To run just thyme-dock: `docker compose up -d app` <br>
+To run just the database: `docker  compose up -d mariadb` <br>
 
-To stop the containers: `docker compose down`
+To stop the containers: `docker compose down` <br>
 The data in the db is preserved across runs.
