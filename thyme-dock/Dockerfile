@@ -15,6 +15,7 @@ FROM eclipse-temurin:27-jre
 WORKDIR /app
 
 RUN groupadd -r spring && useradd -r -g spring spring
+RUN apt-get update && apt-get install -y --no-install-recommends wget
 USER spring:spring
 
 COPY --from=builder /app/target/*.jar app.jar

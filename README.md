@@ -9,5 +9,8 @@ To run both together: `docker compose up --build -d` <br>
 To run just thyme-dock: `docker compose up -d app` <br>
 To run just the database: `docker  compose up -d mariadb` <br>
 
+Health checks are included on both the MariaDB and thme-dock containers.
+To check their health: `docker ps` <br>
+
 To stop the containers: `docker compose down` <br>
 The data in the db is preserved across runs.
