@@ -32,7 +32,7 @@ services:
       SPRING_DATASOURCE_URL: jdbc:mariadb://mariadb:3306/thyme-dock_db
       SPRING_DATASOURCE_USERNAME: app_user
       SPRING_DATASOURCE_PASSWORD: secret
-      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+      SPRING_JPA_HIBERNATE_DDL_AUTO: validate
     healthcheck:
       test:
         [
